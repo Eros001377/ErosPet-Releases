@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.2.5.0",
+    "AssemblyVersion": "0.2.6.0",
     "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包。附带自绘界面与日间/夜间主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1795965234,
-    "Changelog": "修复桌宠不显示：帧贴图首次未就绪时被缓存为空，导致永远取不到纹理"
+    "LastUpdate": 1795965459,
+    "Changelog": "修复贴图跨帧持有导致的 ObjectDisposedException 与白色闪烁"
   }
 ]
