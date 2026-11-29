@@ -1,0 +1,20 @@
+[
+  {
+    "Author": "Eros",
+    "Name": "ErosPlugin",
+    "Punchline": "像素桌宠，可换素材包",
+    "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包。附带自绘界面与日间/夜间主题。",
+    "InternalName": "ErosPlugin",
+    "AssemblyVersion": "0.1.0.0",
+    "RepoUrl": "https://github.com/Eros001377/ErosPet-Plugin",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": ["pet", "ui"],
+    "CategoryTags": ["other"],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLink": "https://github.com/Eros001377/ErosPet-Releases/releases/download/v0.1.0/latest.zip",
+    "LastUpdate": 1795962313,
+    "DownloadCount": 0
+  }
+]
