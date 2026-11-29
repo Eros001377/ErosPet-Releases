@@ -26,6 +26,35 @@ plugins/ErosPlugin/latest.zip    插件本体（DLL + 清单）
 pets.json                        桌宠素材目录
 ```
 
+## 主题目录
+
+`themes.json` 是本插件「主题」页读取的云端主题列表，地址填：
+
+```
+https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes.json
+```
+
+主题是数据文件（`theme.json`），只描述色板与圆角，不含代码：
+
+```json
+{
+  "id": "night",
+  "name": "夜间",
+  "author": "Eros",
+  "version": "1.0.0",
+  "description": "深色面板 + 金色强调",
+  "tags": ["深色"],
+  "palette": {
+    "background": "#101014", "sidebar": "#1E1E27", "panel": "#191920",
+    "control": "#2A2A36", "controlHover": "#353544", "edge": "#2C2C38",
+    "text": "#E9E7E2", "textMuted": "#82808D", "accent": "#D8B36A"
+  },
+  "metrics": { "cardFillAlpha": 0.85, "cardShadowAlpha": 0 }
+}
+```
+
+现有：`themes/night.json`、`themes/day.json`、`themes/harness.json`。
+
 ## 素材目录
 
 `pets.json` 是本插件「桌宠 → 素材来源 → 目录地址」读取的文件，地址填：

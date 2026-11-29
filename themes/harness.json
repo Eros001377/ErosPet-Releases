@@ -1,0 +1,20 @@
+{
+  "id": "harness",
+  "name": "深蓝",
+  "author": "Eros",
+  "version": "1.0.0",
+  "description": "冷灰蓝底 + 蓝色强调",
+  "tags": ["深色", "冷调"],
+  "palette": {
+    "background": "#0F1115",
+    "sidebar": "#151517",
+    "panel": "#1B1B1C",
+    "control": "#232324",
+    "controlHover": "#2C2C2E",
+    "edge": "#3A3A3C",
+    "text": "#EBEEF2",
+    "textMuted": "#ADB2B8",
+    "accent": "#5686FE"
+  },
+  "metrics": { "cardFillAlpha": 0.85 }
+}

@@ -1,0 +1,73 @@
+{
+  "themes": [
+    {
+      "id": "night",
+      "name": "夜间",
+      "author": "Eros",
+      "version": "1.0.0",
+      "description": "深色面板 + 金色强调",
+      "tags": [
+        "深色",
+        "简洁"
+      ],
+      "palette": {
+        "background": "#101014",
+        "sidebar": "#1E1E27",
+        "panel": "#191920",
+        "control": "#2A2A36",
+        "controlHover": "#353544",
+        "edge": "#2C2C38",
+        "text": "#E9E7E2",
+        "textMuted": "#82808D",
+        "accent": "#D8B36A"
+      },
+      "download": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes/night.json"
+    },
+    {
+      "id": "day",
+      "name": "日间",
+      "author": "Eros",
+      "version": "1.0.0",
+      "description": "纸白底 + 铜色强调，卡片带淡投影",
+      "tags": [
+        "浅色",
+        "简洁"
+      ],
+      "palette": {
+        "background": "#F3EFE7",
+        "sidebar": "#E8E2D6",
+        "panel": "#FFFBF3",
+        "control": "#EAE4D8",
+        "controlHover": "#E0D8C9",
+        "edge": "#B5A98F",
+        "text": "#1F1D1A",
+        "textMuted": "#5C564B",
+        "accent": "#86591A"
+      },
+      "download": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes/day.json"
+    },
+    {
+      "id": "harness",
+      "name": "深蓝",
+      "author": "Eros",
+      "version": "1.0.0",
+      "description": "冷灰蓝底 + 蓝色强调",
+      "tags": [
+        "深色",
+        "冷调"
+      ],
+      "palette": {
+        "background": "#0F1115",
+        "sidebar": "#151517",
+        "panel": "#1B1B1C",
+        "control": "#232324",
+        "controlHover": "#2C2C2E",
+        "edge": "#3A3A3C",
+        "text": "#EBEEF2",
+        "textMuted": "#ADB2B8",
+        "accent": "#5686FE"
+      },
+      "download": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes/harness.json"
+    }
+  ]
+}
