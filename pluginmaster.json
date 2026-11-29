@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.2.1.0",
+    "AssemblyVersion": "0.2.2.0",
     "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包。附带自绘界面与日间/夜间主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1795963999,
-    "Changelog": "更换内置桌宠素材（18 组动作、325 帧）；新增首次运行与版本更新的欢迎页"
+    "LastUpdate": 1795964082,
+    "Changelog": "新增桌宠行为面板：待机轮换、随机飞行、点击跃起、拖拽反馈、犯困、悬停提示可逐项开关，节奏参数可调"
   }
 ]
