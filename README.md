@@ -12,12 +12,23 @@ https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/pluginmaster.
 
 然后在插件列表里找到 `ErosPlugin` 安装。
 
-也可以直接从 [Releases](https://github.com/Eros001377/ErosPet-Releases/releases) 下载 `latest.zip`，
-解压到 `%APPDATA%\XIVLauncherCN\devPlugins\ErosPlugin\` 手动使用。
+不通过插件源时，也可以直接下载压缩包，解压到 `%APPDATA%\XIVLauncherCN\devPlugins\ErosPlugin\`：
+
+```
+https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip
+```
+
+## 目录
+
+```
+pluginmaster.json                卫月插件索引
+plugins/ErosPlugin/latest.zip    插件本体（DLL + 清单）
+pets.json                        桌宠素材目录
+```
 
 ## 素材目录
 
-`pets.json` 是本插件「桌宠 → 素材来源 → 目录地址」读取的文件，把地址填成：
+`pets.json` 是本插件「桌宠 → 素材来源 → 目录地址」读取的文件，地址填：
 
 ```
 https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/pets.json
@@ -42,7 +53,7 @@ https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/pets.json
 }
 ```
 
-`download` 指向的压缩包内需要有 `<动作>_<序号>.png` 命名的帧（例如 `idle_a_00.png`），
+`download` 指向的压缩包里需要有 `<动作>_<序号>.png` 命名的帧（例如 `idle_a_00.png`），
 可选的 `pack.json` 与 `preview.png` 会被一并读取。
 
 当前列表为空：素材授权未确认的包不会放到公开仓。
