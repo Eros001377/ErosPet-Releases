@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1795965010,
-    "Changelog": "界面改为顶部页签 + 行式表单（对齐尼尔原作版式）；尼尔不再使用卡片容器；桌宠默认开启"
+    "LastUpdate": 1795965061,
+    "Changelog": "界面改为顶部页签 + 行式表单；桌宠默认开启；新增 /eros welcome 重看欢迎页"
   }
 ]
