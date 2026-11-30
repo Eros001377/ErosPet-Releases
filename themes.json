@@ -1,6 +1,31 @@
 {
   "themes": [
     {
+      "id": "eva",
+      "name": "EVA / NERV 终端",
+      "author": "Eros",
+      "version": "1.0.0",
+      "description": "纯黑终端底 + 单色读出线；NERV终端 / 初号机 / 二号机 三套配色可切换",
+      "tags": [
+        "终端",
+        "CRT",
+        "三套配色"
+      ],
+      "kind": "dll",
+      "palette": {
+        "background": "#0A0805",
+        "sidebar": "#14100A",
+        "panel": "#1A1408",
+        "control": "#2E230C",
+        "controlHover": "#3A2C10",
+        "edge": "#B36A00",
+        "text": "#E8E8E8",
+        "textMuted": "#9CDA7C",
+        "accent": "#FFA028"
+      },
+      "download": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes/eva.zip"
+    },
+    {
       "id": "nightfall",
       "name": "夜巡",
       "author": "Eros",
