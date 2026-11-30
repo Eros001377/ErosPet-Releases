@@ -1,6 +1,30 @@
 {
   "themes": [
     {
+      "id": "nightfall",
+      "name": "夜巡",
+      "author": "Eros",
+      "version": "1.0.0",
+      "description": "深墨底 + 冷青强调（外部主题程序集）",
+      "tags": [
+        "深色",
+        "冷调"
+      ],
+      "kind": "dll",
+      "palette": {
+        "background": "#0D0F14",
+        "sidebar": "#12171C",
+        "panel": "#171C21",
+        "control": "#212831",
+        "controlHover": "#2B343E",
+        "edge": "#38434D",
+        "text": "#E6EDF2",
+        "textMuted": "#8C99A5",
+        "accent": "#59C7BF"
+      },
+      "download": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes/nightfall.zip"
+    },
+    {
       "id": "night",
       "name": "夜间",
       "author": "Eros",
