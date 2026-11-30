@@ -3,8 +3,8 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.6.0.0",
-    "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包，左右键点击可各绑定一个功能。附带自绘界面与云端主题。",
+    "AssemblyVersion": "0.7.0.0",
+    "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包；左右键点击可绑定功能，进入右半屏自动翻转。附带自绘界面与云端主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
     "Tags": [
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796009593,
-    "Changelog": "桌宠左键 / 右键点击可各绑定一个功能：跃起、说话、播放动作、打开主界面或指定页、切换主题与配色、轮换素材与摆位、各类开关、执行游戏内指令"
+    "LastUpdate": 1796013217,
+    "Changelog": "桌宠越过翻转分界线时自动水平镜像（可开关、可调分界线），手动翻转可绑定左右键；补上气泡与乱码打字机的绘制接线"
   }
 ]
