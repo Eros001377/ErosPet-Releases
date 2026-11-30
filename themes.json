@@ -4,8 +4,8 @@
       "id": "eva",
       "name": "EVA / NERV 终端",
       "author": "Eros",
-      "version": "1.0.0",
-      "description": "纯黑终端底 + 单色读出线；NERV终端 / 初号机 / 二号机 三套配色可切换",
+      "version": "1.0.1",
+      "description": "纯黑终端底 + 单色读出线；三套配色可切换；底栏不压内容，初号机档不显示 MAGI 三色灯",
       "tags": [
         "终端",
         "CRT",
