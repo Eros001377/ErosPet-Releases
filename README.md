@@ -24,6 +24,8 @@ https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosP
 pluginmaster.json                卫月插件索引
 plugins/ErosPlugin/latest.zip    插件本体（DLL + 清单）
 pets.json                        桌宠素材目录
+themes.json                      云端主题目录
+themes/                          主题包（数据主题 JSON 与程序集主题 zip）
 ```
 
 ## 主题目录
@@ -34,7 +36,8 @@ pets.json                        桌宠素材目录
 https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes.json
 ```
 
-主题是数据文件（`theme.json`），只描述色板与圆角，不含代码：
+主题分两类：数据主题只描述色板与圆角；程序集主题可自带自绘控件、动效与配色档位。
+数据主题是单个 `theme.json`：
 
 ```json
 {
@@ -54,6 +57,7 @@ https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes.json
 ```
 
 现有数据主题：`themes/night.json`、`themes/day.json`、`themes/harness.json`。
+现有程序集主题：`themes/nightfall.zip`、`themes/eva.zip`（EVA 含 NERV终端 / 初号机 / 二号机 三套配色）。
 
 ### 程序集主题（能力与内置一致）
 
@@ -75,6 +79,8 @@ https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes.json
 
 目录里对应条目的 `download` 指向该 zip 即可，安装后自动加载并启用。
 `api` 目前只支持 1；程序集引用本插件时按简单名解析，不必随插件版本重编译。
+
+程序集实现可选的 `ISkinVariants` 契约后，主题页会显示由主题自绘的配色档位选择器；档位由宿主存档同步，切换后下一帧全量生效。EVA 主题即以此实现三套配色。
 
 ## 素材目录
 
