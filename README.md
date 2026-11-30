@@ -53,7 +53,28 @@ https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/themes.json
 }
 ```
 
-现有：`themes/night.json`、`themes/day.json`、`themes/harness.json`。
+现有数据主题：`themes/night.json`、`themes/day.json`、`themes/harness.json`。
+
+### 程序集主题（能力与内置一致）
+
+需要自绘控件、动效或着色器的主题，打成 zip 上传，内含 `manifest.json` 与程序集：
+
+```json
+{
+  "id": "nightfall",
+  "name": "夜巡",
+  "author": "Eros",
+  "version": "1.0.0",
+  "description": "深墨底 + 冷青强调",
+  "tags": ["深色"],
+  "api": 1,
+  "assembly": "ErosTheme.Nightfall.dll",
+  "entry": "ErosTheme.Nightfall.NightfallSkin"
+}
+```
+
+目录里对应条目的 `download` 指向该 zip 即可，安装后自动加载并启用。
+`api` 目前只支持 1；程序集引用本插件时按简单名解析，不必随插件版本重编译。
 
 ## 素材目录
 
