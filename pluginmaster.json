@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.7.1.0",
+    "AssemblyVersion": "0.7.2.0",
     "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包；左右键点击可绑定功能，进入右半屏自动翻转。附带自绘界面与云端主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796020119,
-    "Changelog": "修复气泡在屏幕顶端被画到视口外、游戏内跟随档不绘制气泡；桌宠页新增「预览气泡」按钮"
+    "LastUpdate": 1796026291,
+    "Changelog": "体积优化：DLL 1.71MB→0.63MB、安装包 1.41MB→0.32MB；移除未使用的内嵌字体，桌宠帧无损转调色板 PNG，清理零引用代码"
   }
 ]
