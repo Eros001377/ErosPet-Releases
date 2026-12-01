@@ -17,11 +17,11 @@
     "DalamudApiLevel": 15,
     "Punchline": "像素桌宠，可换素材包",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
+    "DownloadLinkInstall": "https://api.metladesign.top/files/plugins/ErosPlugin/latest.zip",
+    "DownloadLinkTesting": "https://api.metladesign.top/files/plugins/ErosPlugin/latest.zip",
+    "DownloadLinkUpdate": "https://api.metladesign.top/files/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796137379,
-    "Changelog": "台词文件校验加固：levels 类型与重复点数、diary 缺失提示、256KB 上限；工具消息按素材包隔离"
+    "LastUpdate": 1796120325,
+    "Changelog": "抽卡次数改为服务端权威账本；素材包、主题包与清单全部迁至自建后端，本仓仅保留插件本体分发"
   }
 ]
