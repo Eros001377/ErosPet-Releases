@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://api.metladesign.top/files/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://api.metladesign.top/files/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796120838,
-    "Changelog": "抽卡次数改为服务端权威账本（多设备共享、原子扣减、防加速），次数跨天保留；素材与主题资源全部迁至自建后端；面板新增玩家聚合、发放记录与余额列"
+    "LastUpdate": 1796120976,
+    "Changelog": "抽卡次数改为服务端权威账本（多设备共享、原子扣减、防加速），次数跨天保留；素材与主题资源全部迁至自建后端；面板新增玩家聚合、发放记录与余额列；修正更新检查的同版本误报"
   }
 ]
