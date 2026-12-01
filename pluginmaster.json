@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.17.0.0",
+    "AssemblyVersion": "0.17.1.0",
     "Description": "像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏；卡池与素材包走云端按需下载，内置尼尔与液态玻璃主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796134638,
-    "Changelog": "桌宠日记与心情：每天自动记录陪伴、抚摸、副本与委托，心情按离线天数衰减并影响悬停台词与休息提醒"
+    "LastUpdate": 1796135119,
+    "Changelog": "修复审查问题：心情时间戳与坏日记条目容错、在线心跳区分在线/离线、委托完成时刷新日记、十分钟陪伴委托、连续陪伴只在有效互动时计入"
   }
 ]
