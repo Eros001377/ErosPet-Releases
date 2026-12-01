@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.20.1.0",
+    "AssemblyVersion": "0.20.2.0",
     "Description": "像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏；卡池与素材包走云端按需下载，内置尼尔与液态玻璃主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://api.metladesign.top/files/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://api.metladesign.top/files/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796120325,
-    "Changelog": "抽卡次数改为服务端权威账本；素材包、主题包与清单全部迁至自建后端，本仓仅保留插件本体分发"
+    "LastUpdate": 1796120838,
+    "Changelog": "抽卡次数改为服务端权威账本（多设备共享、原子扣减、防加速），次数跨天保留；素材与主题资源全部迁至自建后端；面板新增玩家聚合、发放记录与余额列"
   }
 ]
