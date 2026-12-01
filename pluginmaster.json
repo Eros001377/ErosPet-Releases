@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.19.0.0",
+    "AssemblyVersion": "0.19.1.0",
     "Description": "像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏；卡池与素材包走云端按需下载，内置尼尔与液态玻璃主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796136435,
-    "Changelog": "好感度台词按角色分开（17 套，5/15/30/50 各 2 句，lines.json 可覆盖）；启动检查新版本并在设置页提示"
+    "LastUpdate": 1796136766,
+    "Changelog": "16 家 AI 台词改为网络人设梗：Claude 的 IP 封号、ChatGPT 的安全策略、Opus 的贵、Copilot 的 commit、Gemini 的幻觉、Grok 的 based 等"
   }
 ]
