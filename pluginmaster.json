@@ -3,8 +3,8 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.7.2.0",
-    "Description": "桌面宠物插件：三种落点、帧动画、可下载与导入素材包；左右键点击可绑定功能，进入右半屏自动翻转。附带自绘界面与云端主题。",
+    "AssemblyVersion": "0.8.0.0",
+    "Description": "像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，可下载或导入素材包与主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
     "Tags": [
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796026291,
-    "Changelog": "体积优化：DLL 1.71MB→0.63MB、安装包 1.41MB→0.32MB；移除未使用的内嵌字体，桌宠帧无损转调色板 PNG，清理零引用代码"
+    "LastUpdate": 1796094207,
+    "Changelog": "新增战斗/过场情境模式、按角色好感度与每日任务（含副本通关奖励）、自定义轮盘、可配置事件动作与素材动画；修复素材安装路径、云端程序集校验、下载并发与点击拖拽判定"
   }
 ]
