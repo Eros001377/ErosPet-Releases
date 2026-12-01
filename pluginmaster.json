@@ -3,8 +3,8 @@
     "Author": "Eros",
     "Name": "ErosPlugin",
     "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.8.0.0",
-    "Description": "像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，可下载或导入素材包与主题。",
+    "AssemblyVersion": "0.9.0.0",
+    "Description": "像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，可下载或导入素材包与主题。内置尼尔与液态玻璃主题。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
     "Tags": [
@@ -21,7 +21,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796094207,
-    "Changelog": "新增战斗/过场情境模式、按角色好感度与每日任务（含副本通关奖励）、自定义轮盘、可配置事件动作与素材动画；修复素材安装路径、云端程序集校验、下载并发与点击拖拽判定"
+    "LastUpdate": 1796123395,
+    "Changelog": "新增内置「液态玻璃」主题：自研 D3D11 毛玻璃管线、磨砂面板与玻璃控件；主题页可单独关闭毛玻璃，回落雾白底"
   }
 ]
