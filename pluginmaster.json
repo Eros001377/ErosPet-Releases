@@ -1,12 +1,13 @@
 [
   {
     "Author": "Eros",
-    "Name": "ErosPlugin",
-    "InternalName": "ErosPlugin",
-    "AssemblyVersion": "0.20.3.0",
+    "Name": "ErosPet",
+    "InternalName": "ErosPet",
+    "AssemblyVersion": "0.20.4.0",
     "Description": "采用液态玻璃界面和气泡的像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，卡池与素材包走云端按需下载。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
+    "IconUrl": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/images/icon.png",
     "Tags": [
       "pet",
       "ui"
@@ -17,12 +18,11 @@
     "DalamudApiLevel": 15,
     "Punchline": "像素桌宠，可换素材包",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/ErosPlugin-0.20.3.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/ErosPlugin-0.20.3.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/ErosPlugin-0.20.3.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.4.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.4.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.4.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796225081,
-    "Changelog": "总览改为桌宠欢迎仪表盘，显示当前桌宠、好感度和今日陪伴。重画内置 2B 的 18 组动作，更新透明狐狸图标，并将调试开关移到设置。",
-    "IconUrl": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPlugin/images/icon.png"
+    "LastUpdate": 1796266016,
+    "Changelog": "项目正式名称统一为 ErosPet，包含插件窗口、插件列表和安装标识。"
   }
 ]
