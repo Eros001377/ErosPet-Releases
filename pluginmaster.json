@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPet",
     "InternalName": "ErosPet",
-    "AssemblyVersion": "0.20.7.0",
+    "AssemblyVersion": "0.20.8.0",
     "Description": "采用液态玻璃界面和气泡的像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，卡池与素材包走云端按需下载。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -18,11 +18,11 @@
     "DalamudApiLevel": 15,
     "Punchline": "像素桌宠，可换素材包",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.7.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.7.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.7.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.8.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.8.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.8.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796285752,
-    "Changelog": "抽卡按钮就近显示结果，每抽获得一个碎片；后台可设置看板娘。修复横幅左侧暗线和桌宠点击分区，精简贡献者详情。"
+    "LastUpdate": 1796287580,
+    "Changelog": "后台玩家列表支持全体发放、认证截止时间、删除碎片和撤销桌宠。优化玩家与认证面板的响应式布局。"
   }
 ]
