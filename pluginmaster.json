@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPet",
     "InternalName": "ErosPet",
-    "AssemblyVersion": "0.20.4.0",
+    "AssemblyVersion": "0.20.5.0",
     "Description": "采用液态玻璃界面和气泡的像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，卡池与素材包走云端按需下载。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -18,11 +18,11 @@
     "DalamudApiLevel": 15,
     "Punchline": "像素桌宠，可换素材包",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.4.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.4.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.4.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.5.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.5.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.5.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796266016,
-    "Changelog": "项目正式名称统一为 ErosPet，包含插件窗口、插件列表和安装标识。"
+    "LastUpdate": 1796279445,
+    "Changelog": "修复窗口持续加载、桌宠朝向和拖动遮挡。2B 待机固定脚底锚点，补齐射击无人机，移除白脸占位和旧调试面板，并修复抽卡委托与抚摸奖励补报。"
   }
 ]
