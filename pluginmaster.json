@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPet",
     "InternalName": "ErosPet",
-    "AssemblyVersion": "0.20.16.0",
+    "AssemblyVersion": "0.20.17.0",
     "Description": "采用液态玻璃界面和气泡的像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，卡池与素材包走云端按需下载。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -18,11 +18,11 @@
     "DalamudApiLevel": 15,
     "Punchline": "像素桌宠，可换素材包",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.16.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.16.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.16.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.17.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.17.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.17.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796314474,
-    "Changelog": "上线十连抽及召唤结果墙。修复单抽与十连恢复时重复扣费、保存失败后抽卡卡住、分辨率变化换角与结果墙裁切。"
+    "LastUpdate": 1796349276,
+    "Changelog": "十连保底：整批至少 1 张 SSR（UR 计入），抽卡页补充保底说明。"
   }
 ]
