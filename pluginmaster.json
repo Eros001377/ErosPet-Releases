@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPet",
     "InternalName": "ErosPet",
-    "AssemblyVersion": "0.20.21.0",
+    "AssemblyVersion": "0.20.22.0",
     "Description": "采用液态玻璃界面和气泡的像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，卡池与素材包走云端按需下载。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -18,11 +18,11 @@
     "DalamudApiLevel": 15,
     "Punchline": "像素桌宠，可换素材包",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.21.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.21.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.21.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.22.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.22.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.22.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796393159,
-    "Changelog": "卡池新增整卡掉落：每抽有 0.05% 概率直接获得角色。卡池概率页与抽卡结果现可显示整卡信息。"
+    "LastUpdate": 1796402674,
+    "Changelog": "新增签名自动更新。新版校验通过后，游戏连续空闲 5 分钟即可暂存，重启游戏生效。可在设置中关闭。"
   }
 ]
