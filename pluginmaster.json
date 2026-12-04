@@ -3,7 +3,7 @@
     "Author": "Eros",
     "Name": "ErosPet",
     "InternalName": "ErosPet",
-    "AssemblyVersion": "0.20.19.0",
+    "AssemblyVersion": "0.20.20.0",
     "Description": "采用液态玻璃界面和气泡的像素桌宠插件，支持战斗与过场情境、自定义轮盘和事件动作。各角色拥有独立的好感度、每日任务和台词收藏，卡池与素材包走云端按需下载。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Eros001377/ErosPet-Releases",
@@ -18,11 +18,11 @@
     "DalamudApiLevel": 15,
     "Punchline": "像素桌宠，可换素材包",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.19.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.19.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.19.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.20.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.20.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Eros001377/ErosPet-Releases/main/plugins/ErosPet/ErosPet-0.20.20.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1796387112,
-    "Changelog": "角色图鉴按 UR、SSR、SR、R 的顺序排列，同稀有度保持原有顺序。"
+    "LastUpdate": 1796387814,
+    "Changelog": "修复 UR 彩色圆角边框的对角连线。"
   }
 ]
